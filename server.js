@@ -22,9 +22,9 @@ const http = require('http')
 
 const app = express()
 
-app.use(auth)
 app.use(cors({origin: "*"}))
 app.use(express.json())
+app.use(auth)
 
 const server = http.createServer(app)
 
