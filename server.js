@@ -51,13 +51,14 @@ pool.getConnection((err, con) => {
 });
 
 // Mensagens padrão:
-const men = {
-    incluir: ""
+const msg = {
+    incluir: "Registro salvo com sucesso!",
+    falha: "Erro inesperado! Favor contate-nos."
 }
 
 // Exporta os módulos:
 module.exports = {
     app: app,
     pool: pool,
-    men: men
+    msg: msg
 }
