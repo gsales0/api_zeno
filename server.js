@@ -52,8 +52,12 @@ pool.getConnection((err, con) => {
 
 // Mensagens padrão:
 const msg = {
-    incluir: "Registro salvo com sucesso!",
-    falha: "Erro inesperado! Favor contate-nos."
+    incluir: "Registro salvo com sucesso!"      ,
+    alterar: "Registro alterado com sucesso!"   ,
+    excluir: "Registro excluido com sucesso!"   ,
+    falha: "Erro inesperado! Favor contate-nos.",
+    duplicado: "Campo Duplicado: "              ,
+    cliente: ""
 }
 
 // Exporta os módulos:
